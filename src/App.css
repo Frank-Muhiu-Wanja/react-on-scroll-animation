@@ -1,0 +1,10 @@
+.text-center {
+  text-align: center;
+}
+.animation {
+  width: 400px;
+  border: solid 1px;
+  height: 80px;
+  background-color: brown;
+  margin: 10px auto;
+}
